@@ -1,0 +1,379 @@
+*{
+    padding: 0%;
+    margin: 0%
+}
+header{    
+    height: 90px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: space-around;
+}
+header h1{
+    font-style: Crete Round, serif;
+    font-size:50px;
+}
+ nav ul li {
+    list-style: none;
+ }
+nav ul{ 
+    display: flex;
+    gap: 20px;
+
+}
+h1 .point{
+    color: rgb(247, 164, 10);
+    font-size: 45px;
+}
+li a {
+    text-decoration:none;
+    color: black;
+    font-weight: bolder;
+    font-size: 20px;
+
+}
+h2{
+    font-size: 4rem;
+    font-family:Space Georgia, 'Times New Roman', Times;
+    margin-top: 20px;
+}
+
+#main-image{
+    border: 1px solid #000 none;
+    height: 550px;
+    width: 100%;
+    background: url('image/main.jpg') center/cover;
+}
+#main-image{
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+#button{
+    background-color: rgb(248, 106, 4);
+    padding: 30px;
+    border: none;
+    border-radius: 3%;
+    color: aliceblue;
+    transition: .3s;
+    font-size: 25px;
+}
+#button:hover{
+    background-color:rgba(0, 183, 255, 0.562) ;
+    cursor: pointer;
+}
+#steps{
+    padding: 55px 5%;
+    display:flex;
+    justify-content:space-between ;
+}
+#steps ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 15px;
+    background-size: auto;
+}
+#steps ul li {
+    text-align: center;
+    padding-top: 150px;
+ /* *padding-top =  l'icone + espace  */
+}
+#step-1{
+    background: url(image/steps-icon-1.png)no-repeat top center ; 
+}
+#step-1 h4{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+}
+#step-1 p {
+    font-family: sans-serif;
+    font-size:20px;
+}
+#step-2{
+    background: url(image/images/steps-icon-2.png)no-repeat top center ;
+}
+#step-2 h4{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+}
+#step-2 p{
+    font-family: sans-serif;
+    font-size:20px;
+}
+#step-3{
+    background: url(image/images/steps-icon-3.png)no-repeat top center;
+}
+#step-3 h4{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+}
+#step-3 p{
+    font-family: sans-serif;
+    font-size:20px; 
+}
+/* posibiliteis  */
+ .wrapper-1{
+    background-color:hwb(0 64% 34% / 0.315);
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    padding: 55px 45px;
+    flex-flow:row wrap;
+}
+#article-1{
+    background: url(image/article-image-1.jpg)no-repeat top center/cover ;
+    width: 460px;
+    height: 290px; 
+    border-radius:10px; 
+}
+#article-2{
+    background: url(image/article-image-2.jpg)no-repeat top center/cover;
+    width: 460px;
+    height: 290px;  
+    border-radius:10px;
+}
+.overlay{
+    background-color:rgb(255, 255, 255,0.96);
+    box-sizing: border-box;
+    height:290px;
+    width: 183px;
+    padding: 28px;
+    border-radius: 10px;
+}
+.overlay h4{
+    text-align: center;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+.overlay p{ 
+    font-size:15px;
+    text-align: center;
+}
+.overlay h4 .underline{
+    font-size:30px;
+    text-decoration: underline;
+    text-decoration-color:hwb(0 25% 73% / 0.315);
+    text-decoration-thickness: 2px;
+
+}
+.button-1{
+    background-color:rgb(248, 106, 4);
+    text-decoration: none;
+    border: 1px solid black none;
+    padding: 2%;
+    text-align: end;
+    border-radius: 4px;
+    margin-top: 10px;
+    color:aliceblue;
+    transition:0.3s;
+}
+.button-1:hover{
+    cursor: pointer;
+    background-color:rgba(0, 183, 255, 0.562);
+
+}
+/* contactez-nous */
+.wrapper-2 h1{
+    text-align: center;
+    padding-top: 10px;
+    text-decoration: underline;
+    text-decoration-thickness:2px;
+    text-decoration-color: rgb(20, 166, 166); 
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+.wrapper-1,
+.wrapper-2 p{
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 35px;
+    font-size:20px;
+    font-family: sans-serif;
+
+}
+form{
+    display: flex;
+    margin-top: 40px;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+label{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+    padding: 4px;
+
+}
+input[type="text"],input[type="email"]{
+    padding: 20px; 
+    font-size: 20px;
+}
+input::placeholder{
+    font-size: 30px;
+}
+.button-0 {
+    padding: 20px;
+    font-weight: bold;
+    font-size:25px;
+    background-color:rgba(8, 226, 255, 0.862) ;
+    border: 1px;
+    border-radius:5px;
+    color: aliceblue;
+    transition: .3s;
+}
+.button-0:hover{
+    cursor:auto;
+    background-color: #000;
+}
+/* footer */
+.wrapper-0{
+    background-color:rgb(21, 18, 18) ;
+    padding: 20px;
+    text-align:center;
+    width: 100%;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.ebi{
+    color:rgb(247, 164, 10); 
+    font-size: 50px;
+}
+.wrapper-0 h1{
+    font-size: 60px;
+    color: aliceblue;
+    margin-bottom: 20px;
+}
+.coptyright,h6{
+color: aliceblue;
+font-size: 20px;
+}
+@media(max-width:800px){
+header h1{
+    font-style: Crete Round, serif;
+    font-size:120%;
+}
+h2{
+    font-size: 2.5rem;
+    font-family:Space Georgia, 'Times New Roman', Times;
+    margin-top: 20px;
+    }
+h1 .point{
+    font-size: 25px;
+    }
+li a {
+    font-size:80%;
+}
+#main-image{
+    border: 1px solid #000 none;
+    min-height:500px auto;
+    background: url('image/main.jpg') center/cover;
+}
+#button{
+    padding:20px;
+    font-size:20px;
+}
+#article-1{
+    background: url(image/article-image-1.jpg)no-repeat top center/cover ;
+    width: 460px;
+    height:auto; 
+    border-radius:10px; 
+}
+#article-2{
+    background: url(image/article-image-2.jpg)no-repeat top center/cover;
+    width: 460px;
+    height:auto;  
+    border-radius:10px;
+}
+#step-1 h4,#step-2 h4,#step-3 h4 {
+    font-size:20px;
+    font-weight:bold;
+}
+#step-1 p ,#step-2 p ,#step-3 p {
+    font-family: sans-serif;
+    font-size:100%;
+}
+.overlay{
+    width:60%;
+}
+.overlay h4{
+    font-size:90%;
+}
+.overlay h4 .underline{
+    font-size:110%;
+}
+.overlay p{
+    font-size:100%;
+}
+.button-1{
+    padding:2.79%;
+    border-radius: 4px;
+    margin-top:15px;
+    font-size:90%;
+}
+.wrapper-2 h1{
+    font-size:100%;
+}
+.wrapper-2 p{
+    padding-top: 20px;
+    margin-bottom:35px;
+    font-size:90%;
+    text-align: center;
+    width:92%;
+}
+#steps ul {
+    display: flex;
+    flex-flow:row wrap;
+    justify-content:center;
+    align-items:center;
+}
+form{
+    margin-top: 40px;
+    gap:10px;
+    margin-bottom: 45px;
+}
+.button-0 {
+    padding:1.5%;
+    font-size:90%;
+    margin-top:auto;
+}
+label{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size:100%;
+}
+input[type="text"],input[type="email"]{
+    padding:15px; 
+    font-size:70%;
+    outline:none;
+}
+input::placeholder{
+    font-size:140%;
+}
+.wrapper-0{
+    width: 100%;
+}
+.wrapper-0 h1{
+    font-size:150%;
+}
+.coptyright,h6{
+font-size:70%;
+}
+}
+
+
